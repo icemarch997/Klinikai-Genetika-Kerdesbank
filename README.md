@@ -1,1 +1,0 @@
-# Klinikai-Genetika-Kerdesbank
